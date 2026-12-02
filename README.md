@@ -38,6 +38,12 @@ A Laravel package that exports Eloquent models to CSV and Excel through a fluent
 
 `PHP` `Laravel` `CSV` `Excel`
 
+### [Rusty Downloader](https://github.com/mehdilight/Rusty-Downloader)
+
+A fast, cross-platform download manager written in Rust, ported from Xtreme Download Manager with a macOS-style interface. It supports segmented downloads with up to 32 connections, pause and resume across restarts, HLS stream capture and muxing, queues, speed limits, categories, proxies, and a browser extension for Chrome, Edge, Brave, and Firefox.
+
+`Rust` `Desktop` `Browser extension`
+
 ### [KeyScribe Docs](https://github.com/mehdilight/keyscribe-docs)
 
 Documentation site for KeyScribe, an offline-first, end-to-end encrypted notes app for Android. The docs cover AES-256-GCM note encryption, RSA-2048 key wrapping backed by the Android Keystore, encrypted note sharing, and password-protected backups.
